@@ -10,6 +10,7 @@ app = FastAPI(title="AgentGuard API")
 
 
 # Register the function below to handle GET requests to /api/health.
+@app.get("/api/health")
 def health():
     """Checks the API is up and can reach MySQL."""
     try:
