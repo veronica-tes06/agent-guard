@@ -14,3 +14,5 @@ pymysql>=1.1
 cryptography>=42
 # Loads the settings from the .env file into environment variables
 python-dotenv>=1.0
+# Client for the model's API; Ollama serves the same API format as OpenAI
+openai>=1.40
